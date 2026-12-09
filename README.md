@@ -48,3 +48,4 @@ Add the domain, submit `https://YOUR-DOMAIN/sitemap.xml`, and use URL Inspection
 - This is a client-side React app. Google renders JavaScript, but static pre-rendering is more robust. When you have traction, move to `vite-react-ssg` or Next.js.
 - Calculators use standard formulas (simple weighted average, unweighted 4.0 GPA). Cutoffs, rounding and curves vary by school, which the pages say.
 - New sites rank slowly. Treat month 1 as setup, month 2–3 as first traffic.
+# easygradecalculator
