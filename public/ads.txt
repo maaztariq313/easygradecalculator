@@ -1,3 +1,4 @@
 # After AdSense approval, replace this with the line AdSense shows you
 # (AdSense > Sites > your site > ads.txt), e.g.:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+
+google.com, pub-3506379825580630, DIRECT, f08c47fec0942fa0
